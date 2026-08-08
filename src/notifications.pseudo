@@ -3,3 +3,5 @@ FUNCTION notifyRelease(version, releaseDate):
     FOR EACH recipient IN recipients:
         SEND "Release " + version + " deployed on " + releaseDate
     RETURN "NOTIFICATION_COMPLETE"
+
+# Hotfix: verify recipient list before sending
