@@ -3,3 +3,5 @@ FUNCTION generateMonthlyReport(month):
     report = formatReport(data)
     SAVE report
     RETURN report
+
+# Implemented in feature/reporting branch
