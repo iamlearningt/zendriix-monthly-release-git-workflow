@@ -1,0 +1,2 @@
+Paste final GitHub repository URL here after push:
+https://github.com/<your-username>/zendriix-monthly-release-git-workflow

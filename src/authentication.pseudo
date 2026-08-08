@@ -1,0 +1,6 @@
+FUNCTION authenticateUser(username, password):
+    IF username IS EMPTY OR password IS EMPTY:
+        RETURN "INVALID_INPUT"
+    IF credentialsAreValid(username, password):
+        RETURN "AUTHENTICATED"
+    RETURN "ACCESS_DENIED"
