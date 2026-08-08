@@ -4,3 +4,5 @@ FUNCTION authenticateUser(username, password):
     IF credentialsAreValid(username, password):
         RETURN "AUTHENTICATED"
     RETURN "ACCESS_DENIED"
+
+# Implemented in feature/authentication branch
